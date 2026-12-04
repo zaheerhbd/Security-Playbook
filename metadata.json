@@ -1,0 +1,6 @@
+{
+  "name": "Security Playbook",
+  "description": "An illustrated editorial web security handbook explaining 8 core OWASP risks in plain English with side-by-side Vulnerable vs. Fixed code for Angular, ASP.NET Core Web API, and Entity Framework Core.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
